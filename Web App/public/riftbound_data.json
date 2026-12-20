@@ -1969,7 +1969,7 @@
     "tags": [],
     "championTag": null,
     "isSignature": false,
-    "text": "Deal 3 to a unit.\nDeal 3 to a unit.",
+    "text": "Do  this 2 times: Deal 3 to a unit. (You can choose different units).",
     "effect": null,
     "bannedIn": [],
     "bannedSince": null,
@@ -10609,7 +10609,7 @@
     ],
     "championTag": null,
     "isSignature": true,
-    "text": "Deal 2 to a unit.\nDeal 2 to a unit.\nDeal 2 to a unit.\nDeal 2 to a unit.\nDeal 2 to a unit.\nDeal 2 to a unit.",
+    "text": "Do this 6 times: Deal 2 to a unit. (You can choose different units).",
     "effect": null,
     "bannedIn": [],
     "bannedSince": null,
@@ -13800,7 +13800,7 @@
     "name": "Draven, Vanquisher",
     "setCode": "SFD",
     "collectorNumber": 20,
-    "artistName": "League Splash Team",
+    "artistName": "Six More Vodka",
     "imageUrl": "https://lachieburne.github.io/Bounded/card_images/SFD-020.webp",
     "domain": [
       "FURY"
@@ -29170,7 +29170,7 @@
     "name": "Pyke, Returned",
     "setCode": "UNL",
     "collectorNumber": 145,
-    "artistName": "Six More Vodka",
+    "artistName": "League Splash Team",
     "imageUrl": "https://lachieburne.github.io/Bounded/card_images/UNL-145a.webp",
     "domain": [
       "CHAOS"
@@ -34495,7 +34495,7 @@
     "name": "Akali, Deadly Weapon",
     "setCode": "VEN",
     "collectorNumber": 21,
-    "artistName": "Wild Rift Splash Team",
+    "artistName": "League Splash Team",
     "imageUrl": "https://lachieburne.github.io/Bounded/card_images/VEN-021a.webp",
     "domain": [
       "FURY"
@@ -35739,7 +35739,7 @@
     "domain": [
       "MIND"
     ],
-    "rarity": "UNCOMMON",
+    "rarity": "COMMON",
     "type": "UNIT",
     "cost": 2,
     "might": 2,
@@ -37373,7 +37373,7 @@
     "domain": [
       "CHAOS"
     ],
-    "rarity": "UNCOMMON",
+    "rarity": "COMMON",
     "type": "UNIT",
     "cost": 3,
     "might": 3,
@@ -37659,7 +37659,7 @@
     "domain": [
       "CHAOS"
     ],
-    "rarity": "COMMON",
+    "rarity": "UNCOMMON",
     "type": "UNIT",
     "cost": 3,
     "might": 3,
@@ -38163,7 +38163,7 @@
     "name": "Kharox",
     "setCode": "VEN",
     "collectorNumber": 114,
-    "artistName": "Six More Vodka",
+    "artistName": "Envar Studio",
     "imageUrl": "https://lachieburne.github.io/Bounded/card_images/VEN-114.webp",
     "domain": [
       "CHAOS"
@@ -41264,7 +41264,7 @@
     "name": "Mel - Soul's Reflection",
     "setCode": "VEN",
     "collectorNumber": 195,
-    "artistName": "Envar Studio",
+    "artistName": "Minji Kim",
     "imageUrl": "https://lachieburne.github.io/Bounded/card_images/VEN-195.webp",
     "domain": [
       "MIND",
@@ -41299,7 +41299,7 @@
     "name": "Mel - Soul's Reflection",
     "setCode": "VEN",
     "collectorNumber": 195,
-    "artistName": "Envar Studio",
+    "artistName": "Minji Kim",
     "imageUrl": "https://lachieburne.github.io/Bounded/card_images/VEN-195_star.webp",
     "domain": [
       "MIND",
@@ -42224,7 +42224,7 @@
     "name": "Lux, Crownguard",
     "setCode": "VEN",
     "collectorNumber": 6,
-    "artistName": "Envar Studio",
+    "artistName": "Wild Rift Splash Team",
     "imageUrl": "https://lachieburne.github.io/Bounded/card_images/VEN-SP6.webp",
     "domain": [
       "ORDER"
@@ -42668,7 +42668,7 @@
     "tags": [],
     "championTag": null,
     "isSignature": false,
-    "text": "When you play this or when this leaves the board, banish the top card of your Main Deck. Until your next Ending Phase, you may play that card. (You still pay its costs.)\n[Energy 2][Rune Chaos], [Exhaust]: Kill this.",
+    "text": "When you play this or when this leaves the board, banish the top card of your Main Deck. Until your next Ending Phase, you may play that card. (You still pay its costs.)\n[Energy 2][Rune Fury], [Exhaust]: Kill this.",
     "effect": null,
     "bannedIn": [],
     "bannedSince": null,
@@ -47042,7 +47042,7 @@
     "tags": [],
     "championTag": null,
     "isSignature": false,
-    "text": "[Show Off] a card with Energy cost [Energy 7] or more. (As you play this, you may reveal such a card from hand or pick a friendly one.)\nPlay two 1 [Might] Recruit unit tokens to your base. If you showed off, play four to your base instead.disa",
+    "text": "[Show Off] a card with Energy cost [Energy 7] or more. (As you play this, you may reveal such a card from hand or pick a friendly one.)\nPlay two 1 [Might] Recruit unit tokens to your base. If you showed off, play four to your base instead.",
     "effect": null,
     "bannedIn": [],
     "bannedSince": null,
