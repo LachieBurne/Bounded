@@ -1042,9 +1042,9 @@
     },
     "OGN-151b": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-lee-sin-centered-rare": 34.55
+        "riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-lee-sin-centered-rare": 34.17
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "OGN-152": {
       "ids": {
@@ -1370,7 +1370,7 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-teemo-scout-gg-ez-promo": 900.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "OGN-198": {
       "ids": {
@@ -2176,7 +2176,7 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-origins-proving-grounds-annie-fiery-epic": 1.79
       },
-      "updated": "2026-12-18"
+      "updated": "2026-12-22"
     },
     "OGS-002": {
       "ids": {
@@ -2222,9 +2222,9 @@
     },
     "OGS-009": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-origins-proving-grounds-master-yi-honed-epic": 0.65
+        "riftbound-league-of-legends-trading-card-game-origins-proving-grounds-master-yi-honed-epic": 0.61
       },
-      "updated": "2026-12-18"
+      "updated": "2026-12-22"
     },
     "OGS-010": {
       "ids": {
@@ -2248,13 +2248,13 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-origins-proving-grounds-garen-commander-epic": 0.37
       },
-      "updated": "2026-12-18"
+      "updated": "2026-12-22"
     },
     "OGS-014": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-origins-proving-grounds-lux-crownguard-epic": 0.01
       },
-      "updated": "2026-12-18"
+      "updated": "2026-12-22"
     },
     "OGS-015": {
       "ids": {
@@ -2276,9 +2276,9 @@
     },
     "OGS-018": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-origins-proving-grounds-tibbers-epic": 0.61
+        "riftbound-league-of-legends-trading-card-game-origins-proving-grounds-tibbers-epic": 0.47
       },
-      "updated": "2026-12-18"
+      "updated": "2026-12-22"
     },
     "OGS-019": {
       "ids": {
@@ -2288,9 +2288,9 @@
     },
     "OGS-020": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-origins-proving-grounds-highlander-epic": 0.62
+        "riftbound-league-of-legends-trading-card-game-origins-proving-grounds-highlander-epic": 0.55
       },
-      "updated": "2026-12-18"
+      "updated": "2026-12-22"
     },
     "OGS-021": {
       "ids": {
@@ -2302,7 +2302,7 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-origins-proving-grounds-final-spark-epic": 0.01
       },
-      "updated": "2026-12-18"
+      "updated": "2026-12-22"
     },
     "OGS-023": {
       "ids": {
@@ -2312,9 +2312,9 @@
     },
     "OGS-024": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-origins-proving-grounds-decisive-strike-epic": 0.4
+        "riftbound-league-of-legends-trading-card-game-origins-proving-grounds-decisive-strike-epic": 0.38
       },
-      "updated": "2026-12-18"
+      "updated": "2026-12-22"
     },
     "OGS-279": {
       "ids": {
@@ -2462,9 +2462,9 @@
     },
     "RAD-020a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-mordekaiser-twice-slain-alternate-art-showcase": 0.99
+        "riftbound-league-of-legends-trading-card-game-radiance-mordekaiser-twice-slain-alternate-art-showcase": 0.88
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-021": {
       "ids": {
@@ -2474,9 +2474,9 @@
     },
     "RAD-021a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-ekko-revolutionary-alternate-art-showcase": 2.16
+        "riftbound-league-of-legends-trading-card-game-radiance-ekko-revolutionary-alternate-art-showcase": 2.25
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-022": {
       "ids": {
@@ -2494,7 +2494,7 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-ziggs-short-fused-alternate-art-showcase": 1.94
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-024": {
       "ids": {
@@ -2614,7 +2614,7 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-orianna-exquisite-alternate-art-showcase": 2.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-043": {
       "ids": {
@@ -2624,9 +2624,9 @@
     },
     "RAD-043a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-riven-broken-blade-alternate-art-showcase": 1.7
+        "riftbound-league-of-legends-trading-card-game-radiance-riven-broken-blade-alternate-art-showcase": 1.22
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-044": {
       "ids": {
@@ -2642,9 +2642,9 @@
     },
     "RAD-045a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-k-sante-dauntless-alternate-art-showcase": 0.68
+        "riftbound-league-of-legends-trading-card-game-radiance-k-sante-dauntless-alternate-art-showcase": 0.63
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-046": {
       "ids": {
@@ -2744,9 +2744,9 @@
     },
     "RAD-061a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-ekko-ingenious-alternate-art-showcase": 0.78
+        "riftbound-league-of-legends-trading-card-game-radiance-ekko-ingenious-alternate-art-showcase": 0.73
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-062": {
       "ids": {
@@ -2776,7 +2776,7 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-seraphine-inspiring-alternate-art-showcase": 0.67
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-066": {
       "ids": {
@@ -2798,9 +2798,9 @@
     },
     "RAD-068a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-orianna-mechanical-marvel-alternate-art-showcase": 3.11
+        "riftbound-league-of-legends-trading-card-game-radiance-orianna-mechanical-marvel-alternate-art-showcase": 2.89
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-069": {
       "ids": {
@@ -2914,7 +2914,7 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-k-sante-courageous-alternate-art-showcase": 1.49
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-087": {
       "ids": {
@@ -2942,9 +2942,9 @@
     },
     "RAD-090a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-evelynn-consuming-alternate-art-showcase": 3.08
+        "riftbound-league-of-legends-trading-card-game-radiance-evelynn-consuming-alternate-art-showcase": 2.97
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-091": {
       "ids": {
@@ -2954,9 +2954,9 @@
     },
     "RAD-091a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-jarvan-iv-martial-paragon-alternate-art-showcase": 0.79
+        "riftbound-league-of-legends-trading-card-game-radiance-jarvan-iv-martial-paragon-alternate-art-showcase": 0.87
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-092": {
       "ids": {
@@ -3070,7 +3070,7 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-evelynn-in-control-alternate-art-showcase": 1.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-110": {
       "ids": {
@@ -3092,9 +3092,9 @@
     },
     "RAD-112a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-ziggs-explosive-alternate-art-showcase": 1.11
+        "riftbound-league-of-legends-trading-card-game-radiance-ziggs-explosive-alternate-art-showcase": 1.12
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-113": {
       "ids": {
@@ -3110,9 +3110,9 @@
     },
     "RAD-114a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-riven-deserter-alternate-art-showcase": 5.83
+        "riftbound-league-of-legends-trading-card-game-radiance-riven-deserter-alternate-art-showcase": 5.58
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-115": {
       "ids": {
@@ -3230,9 +3230,9 @@
     },
     "RAD-133a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-jarvan-iv-royal-heir-alternate-art-showcase": 0.96
+        "riftbound-league-of-legends-trading-card-game-radiance-jarvan-iv-royal-heir-alternate-art-showcase": 0.89
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-134": {
       "ids": {
@@ -3262,7 +3262,7 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-mordekaiser-dominating-alternate-art-showcase": 4.98
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-138": {
       "ids": {
@@ -3272,9 +3272,9 @@
     },
     "RAD-138a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-seraphine-not-alone-alternate-art-showcase": 1.62
+        "riftbound-league-of-legends-trading-card-game-radiance-seraphine-not-alone-alternate-art-showcase": 1.63
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-139": {
       "ids": {
@@ -3452,190 +3452,190 @@
     },
     "RAD-168": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-ekko-boy-who-shattered-time-overnumbered-showcase": 37.33
+        "riftbound-league-of-legends-trading-card-game-radiance-ekko-boy-who-shattered-time-overnumbered-showcase": 37.41
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-168*": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-ekko-boy-who-shattered-time-signature-showcase": 417.72
+        "riftbound-league-of-legends-trading-card-game-radiance-ekko-boy-who-shattered-time-signature-showcase": 405.69
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-169": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-ziggs-hexplosives-expert-overnumbered-showcase": 76.84
+        "riftbound-league-of-legends-trading-card-game-radiance-ziggs-hexplosives-expert-overnumbered-showcase": 71.51
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-169*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-ziggs-hexplosives-expert-signature-showcase": 587.37
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-170": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-mordekaiser-iron-revenant-overnumbered-showcase": 101.8
+        "riftbound-league-of-legends-trading-card-game-radiance-mordekaiser-iron-revenant-overnumbered-showcase": 98.68
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-170*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-mordekaiser-iron-revenant-signature-showcase": 450.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-171": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-orianna-lady-of-clockwork-overnumbered-showcase": 66.12
+        "riftbound-league-of-legends-trading-card-game-radiance-orianna-lady-of-clockwork-overnumbered-showcase": 62.3
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-171*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-orianna-lady-of-clockwork-signature-showcase": 390.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-172": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-k-sante-pride-of-nazumah-overnumbered-showcase": 37.02
+        "riftbound-league-of-legends-trading-card-game-radiance-k-sante-pride-of-nazumah-overnumbered-showcase": 36.86
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-172*": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-k-sante-pride-of-nazumah-signature-showcase": 276.44
+        "riftbound-league-of-legends-trading-card-game-radiance-k-sante-pride-of-nazumah-signature-showcase": 269.91
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-173": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-riven-the-exile-overnumbered-showcase": 110.0
+        "riftbound-league-of-legends-trading-card-game-radiance-riven-the-exile-overnumbered-showcase": 101.59
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-173*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-riven-the-exile-signature-showcase": 913.53
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-174": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-seraphine-starry-eyed-songstress-overnumbered-showcase": 82.51
+        "riftbound-league-of-legends-trading-card-game-radiance-seraphine-starry-eyed-songstress-overnumbered-showcase": 79.11
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-174*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-seraphine-starry-eyed-songstress-signature-showcase": 763.66
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-175": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-evelynn-agony-s-embrace-overnumbered-showcase": 90.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-175*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-evelynn-agony-s-embrace-signature-showcase": 878.91
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-176": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-jarvan-iv-exemplar-of-demacia-overnumbered-showcase": 30.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-177": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-ekko-revolutionary-overnumbered-showcase": 40.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-178": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-k-sante-courageous-heartsteel-overnumbered-showcase": 41.08
+        "riftbound-league-of-legends-trading-card-game-radiance-k-sante-courageous-heartsteel-overnumbered-showcase": 39.77
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-178*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-k-sante-courageous-heartsteel-signature-showcase": 187.95
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-179": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-aphelios-exalted-heartsteel-overnumbered-showcase": 20.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-179*": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-aphelios-exalted-heartsteel-signature-showcase": 283.78,
+        "riftbound-league-of-legends-trading-card-game-radiance-aphelios-exalted-heartsteel-signature-showcase": 295.97,
         "riftbound-league-of-legends-trading-card-game-radiance-jarvan-iv-exemplar-of-demacia-signature-showcase": 200.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-180": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-ezreal-dashing-heartsteel-overnumbered-showcase": 42.85
+        "riftbound-league-of-legends-trading-card-game-radiance-ezreal-dashing-heartsteel-overnumbered-showcase": 42.07
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-180*": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-ezreal-dashing-heartsteel-signature-showcase": 442.24
+        "riftbound-league-of-legends-trading-card-game-radiance-ezreal-dashing-heartsteel-signature-showcase": 427.27
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-181": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-yone-blademaster-heartsteel-overnumbered-showcase": 38.88
+        "riftbound-league-of-legends-trading-card-game-radiance-yone-blademaster-heartsteel-overnumbered-showcase": 38.56
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-181*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-yone-blademaster-heartsteel-signature-showcase": 353.41
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-182": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-kayn-unleashed-heartsteel-overnumbered-showcase": 25.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-182*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-kayn-unleashed-heartsteel-signature-showcase": 476.75
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-183": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-sett-kingpin-heartsteel-overnumbered-showcase": 73.58
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-183*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-sett-kingpin-heartsteel-signature-showcase": 405.46
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-184": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-packed-amphitheater-ultimate-showcase": 352.5
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-R01": {
       "ids": {
@@ -3645,15 +3645,15 @@
     },
     "RAD-R01a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-fury-rune-r01a-showcase": 2.14
+        "riftbound-league-of-legends-trading-card-game-radiance-fury-rune-r01a-showcase": 2.37
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-R01b": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-fury-rune-r01b-showcase": 4.38
+        "riftbound-league-of-legends-trading-card-game-radiance-fury-rune-r01b-showcase": 4.25
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-R02": {
       "ids": {
@@ -3663,15 +3663,15 @@
     },
     "RAD-R02a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-calm-rune-r02a-showcase": 2.43
+        "riftbound-league-of-legends-trading-card-game-radiance-calm-rune-r02a-showcase": 2.44
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-R02b": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-calm-rune-r02b-showcase": 5.24
+        "riftbound-league-of-legends-trading-card-game-radiance-calm-rune-r02b-showcase": 5.21
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-R03": {
       "ids": {
@@ -3681,15 +3681,15 @@
     },
     "RAD-R03a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-mind-rune-r03a-showcase": 2.64
+        "riftbound-league-of-legends-trading-card-game-radiance-mind-rune-r03a-showcase": 2.66
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-R03b": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-mind-rune-r03b-showcase": 4.83
+        "riftbound-league-of-legends-trading-card-game-radiance-mind-rune-r03b-showcase": 4.63
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-R04": {
       "ids": {
@@ -3699,15 +3699,15 @@
     },
     "RAD-R04a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-body-rune-r04a-showcase": 1.8
+        "riftbound-league-of-legends-trading-card-game-radiance-body-rune-r04a-showcase": 1.85
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-R04b": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-body-rune-r04b-showcase": 3.12
+        "riftbound-league-of-legends-trading-card-game-radiance-body-rune-r04b-showcase": 3.09
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-R05": {
       "ids": {
@@ -3717,15 +3717,15 @@
     },
     "RAD-R05a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-chaos-rune-r05a-showcase": 3.09
+        "riftbound-league-of-legends-trading-card-game-radiance-chaos-rune-r05a-showcase": 2.77
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-R05b": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-chaos-rune-r05b-showcase": 3.95
+        "riftbound-league-of-legends-trading-card-game-radiance-chaos-rune-r05b-showcase": 3.9
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-R06": {
       "ids": {
@@ -3737,43 +3737,43 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-order-rune-r06a-showcase": 2.12
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-R06b": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-order-rune-r06b-showcase": 4.05
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-SP1": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-radiance-ahri-confident-k-da-special-art-card-showcase": 10.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-SP2": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-akali-brash-k-da-special-art-card-showcase": 11.11
+        "riftbound-league-of-legends-trading-card-game-radiance-akali-brash-k-da-special-art-card-showcase": 10.82
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-SP3": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-evelynn-in-control-k-da-special-art-card-showcase": 9.92
+        "riftbound-league-of-legends-trading-card-game-radiance-evelynn-in-control-k-da-special-art-card-showcase": 9.64
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-SP4": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-kai-sa-rebel-k-da-special-art-card-showcase": 10.87
+        "riftbound-league-of-legends-trading-card-game-radiance-kai-sa-rebel-k-da-special-art-card-showcase": 10.89
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-SP5": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-radiance-seraphine-not-alone-k-da-special-art-card-showcase": 7.57
+        "riftbound-league-of-legends-trading-card-game-radiance-seraphine-not-alone-k-da-special-art-card-showcase": 7.49
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "RAD-T01": {
       "ids": {
@@ -5670,169 +5670,169 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-arena-kingpin-common": 0.05
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-002": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-inferna-common": 0.11
+        "riftbound-league-of-legends-trading-card-game-unleashed-inferna-common": 0.02
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-003": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-mischievous-marai-common": 0.1
+        "riftbound-league-of-legends-trading-card-game-unleashed-mischievous-marai-common": 0.01
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-004": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-prepared-neophyte-common": 0.06
+        "riftbound-league-of-legends-trading-card-game-unleashed-prepared-neophyte-common": 0.05
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-005": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-revna-the-lorekeeper-common": 0.05
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-006": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-sharkling-common": 0.05
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-007": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-smite-common": 0.08
+        "riftbound-league-of-legends-trading-card-game-unleashed-smite-common": 0.01
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-008": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-towering-pairofant-common": 0.02
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-009": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-upstage-comedy-common": 0.05
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-010": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-vault-breaker-common": 0.09
+        "riftbound-league-of-legends-trading-card-game-unleashed-vault-breaker-common": 0.08
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-011": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-fresh-beans-uncommon": 0.04
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-012": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-lord-broadmane-uncommon": 0.06
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-013": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-lotus-trap-uncommon": 0.12
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-014": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-monster-harpoon-uncommon": 0.05
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-015": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-right-of-conquest-uncommon": 0.04
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-016": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-scorchclaw-uncommon": 0.05
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-017": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-square-up-uncommon": 0.11
+        "riftbound-league-of-legends-trading-card-game-unleashed-square-up-uncommon": 0.1
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-018": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-yeti-brawler-uncommon": 0.08
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-019": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-blighted-battleaxe-rare": 0.25
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-020": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-dancing-grenade-rare": 0.1
+        "riftbound-league-of-legends-trading-card-game-unleashed-dancing-grenade-rare": 0.11
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-021": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-grim-apothecary-rare": 0.21
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-022": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-jhin-murderous-artist-rare": 0.24
+        "riftbound-league-of-legends-trading-card-game-unleashed-jhin-murderous-artist-rare": 0.25
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-022a": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-jhin-murderous-artist-alternate-art-showcase": 4.76
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-023": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-katarina-reckless-rare": 0.16
+        "riftbound-league-of-legends-trading-card-game-unleashed-katarina-reckless-rare": 0.17
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-024": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-rengar-unseen-rare": 0.25
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-024a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-rengar-unseen-alternate-art-showcase": 2.38
+        "riftbound-league-of-legends-trading-card-game-unleashed-rengar-unseen-alternate-art-showcase": 2.45
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-025": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-undying-legion-rare": 0.12
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-026": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-xerath-freed-rare": 0.14
+        "riftbound-league-of-legends-trading-card-game-unleashed-xerath-freed-rare": 0.12
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-027": {
       "ids": {
@@ -5848,9 +5848,9 @@
     },
     "UNL-028a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-pyke-dockside-butcher-alternate-art-showcase": 12.63
+        "riftbound-league-of-legends-trading-card-game-unleashed-pyke-dockside-butcher-alternate-art-showcase": 13.19
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-029": {
       "ids": {
@@ -5862,7 +5862,7 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-red-brambleback-alternate-art-showcase": 1.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-030": {
       "ids": {
@@ -5872,177 +5872,177 @@
     },
     "UNL-030a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-vi-hotheaded-alternate-art-showcase": 1.15
+        "riftbound-league-of-legends-trading-card-game-unleashed-vi-hotheaded-alternate-art-showcase": 1.13
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-031": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-combat-experience-common": 0.04
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-032": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-double-trouble-common": 0.07
+        "riftbound-league-of-legends-trading-card-game-unleashed-double-trouble-common": 0.04
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-033": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-frisky-hunter-common": 0.06
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-034": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-herald-of-spring-common": 0.05
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-035": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-monch-common": 0.04
+        "riftbound-league-of-legends-trading-card-game-unleashed-monch-common": 0.03
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-036": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-mutated-mouser-common": 0.09
+        "riftbound-league-of-legends-trading-card-game-unleashed-mutated-mouser-common": 0.08
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-037": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-shadow-watcher-common": 0.06
+        "riftbound-league-of-legends-trading-card-game-unleashed-shadow-watcher-common": 0.05
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-038": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-skyward-strike-common": 0.06
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-039": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-soul-sword-common": 0.07
+        "riftbound-league-of-legends-trading-card-game-unleashed-soul-sword-common": 0.06
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-040": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-wuju-apprentice-common": 0.03
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-041": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-allay-eager-admirer-uncommon": 0.12
+        "riftbound-league-of-legends-trading-card-game-unleashed-allay-eager-admirer-uncommon": 0.11
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-042": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-back-off-uncommon": 0.25
+        "riftbound-league-of-legends-trading-card-game-unleashed-back-off-uncommon": 0.21
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-043": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-enthusiastic-promoter-uncommon": 0.06
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-044": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-flurry-of-feathers-uncommon": 0.12
+        "riftbound-league-of-legends-trading-card-game-unleashed-flurry-of-feathers-uncommon": 0.13
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-045": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-forgotten-signpost-uncommon": 0.11
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-046": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-friendship-uncommon": 0.12
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-047": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-mosstomper-uncommon": 0.08
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-048": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-trevor-snoozebottom-uncommon": 0.1
+        "riftbound-league-of-legends-trading-card-game-unleashed-trevor-snoozebottom-uncommon": 0.09
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-049": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-honeyfruit-rare": 0.02
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-050": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-iascylla-rare": 0.12
+        "riftbound-league-of-legends-trading-card-game-unleashed-iascylla-rare": 0.11
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-051": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-ivern-nurturer-rare": 0.14
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-051a": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-ivern-nurturer-alternate-art-showcase": 1.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-052": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-nami-headstrong-rare": 0.25
+        "riftbound-league-of-legends-trading-card-game-unleashed-nami-headstrong-rare": 0.22
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-053": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-scuttle-crab-rare": 1.18
+        "riftbound-league-of-legends-trading-card-game-unleashed-scuttle-crab-rare": 1.53
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-054": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-tricksy-tentacles-rare": 0.14
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-055": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-vex-mocking-rare": 0.16
+        "riftbound-league-of-legends-trading-card-game-unleashed-vex-mocking-rare": 0.13
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-055a": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-vex-mocking-alternate-art-showcase": 0.99
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-056": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-yuumi-magical-cat-rare": 0.12
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-057": {
       "ids": {
@@ -6060,7 +6060,7 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-lillia-protector-of-dreams-alternate-art-showcase": 3.5
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-059": {
       "ids": {
@@ -6070,9 +6070,9 @@
     },
     "UNL-059a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-master-yi-unstoppable-alternate-art-showcase": 1.55
+        "riftbound-league-of-legends-trading-card-game-unleashed-master-yi-unstoppable-alternate-art-showcase": 1.52
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-060": {
       "ids": {
@@ -6084,175 +6084,175 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-vilemaw-alternate-art-showcase": 15.32
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-061": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-downstage-dramatics-common": 0.06
+        "riftbound-league-of-legends-trading-card-game-unleashed-downstage-dramatics-common": 0.05
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-062": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-dramatic-visionary-common": 0.04
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-063": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-eclipse-common": 0.05
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-064": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-fate-weaver-common": 0.03
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-065": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-icevale-archer-common": 0.03
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-066": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-moonlight-affliction-common": 0.03
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-067": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-ruined-rex-common": 0.09
+        "riftbound-league-of-legends-trading-card-game-unleashed-ruined-rex-common": 0.06
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-068": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-spectral-centaur-common": 0.04
+        "riftbound-league-of-legends-trading-card-game-unleashed-spectral-centaur-common": 0.03
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-069": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-sprite-burst-common": 0.11
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-070": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-turn-to-dust-common": 0.1
+        "riftbound-league-of-legends-trading-card-game-unleashed-turn-to-dust-common": 0.01
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-071": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-chakram-dancer-uncommon": 0.07
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-072": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-crescent-strike-uncommon": 0.09
+        "riftbound-league-of-legends-trading-card-game-unleashed-crescent-strike-uncommon": 0.08
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-073": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-deadly-flourish-uncommon": 0.27
+        "riftbound-league-of-legends-trading-card-game-unleashed-deadly-flourish-uncommon": 0.21
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-074": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-frigid-jewel-uncommon": 0.15
+        "riftbound-league-of-legends-trading-card-game-unleashed-frigid-jewel-uncommon": 0.02
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-075": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-gustwalker-uncommon": 0.07
+        "riftbound-league-of-legends-trading-card-game-unleashed-gustwalker-uncommon": 0.09
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-076": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-petal-pixie-uncommon": 0.1
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-077": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-soul-shepherd-uncommon": 0.11
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-078": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-sprite-fountain-uncommon": 2.0
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-079": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-diana-lunari-rare": 0.16
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-079a": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-diana-lunari-alternate-art-showcase": 3.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-080": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-hwei-brooding-painter-rare": 1.49
+        "riftbound-league-of-legends-trading-card-game-unleashed-hwei-brooding-painter-rare": 1.33
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-081": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-keeper-of-masks-rare": 0.16
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-082": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-lillia-fae-fawn-rare": 0.32
+        "riftbound-league-of-legends-trading-card-game-unleashed-lillia-fae-fawn-rare": 0.28
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-082a": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-lillia-fae-fawn-alternate-art-showcase": 4.99
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-083": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-smoke-and-mirrors-rare": 0.85
+        "riftbound-league-of-legends-trading-card-game-unleashed-smoke-and-mirrors-rare": 0.82
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-084": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-sprite-queen-rare": 0.23
+        "riftbound-league-of-legends-trading-card-game-unleashed-sprite-queen-rare": 0.16
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-085": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-sumpworks-map-rare": 0.1
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-086": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-zilean-time-mage-rare": 0.15
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-087": {
       "ids": {
@@ -6262,9 +6262,9 @@
     },
     "UNL-087a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-blue-sentinel-alternate-art-showcase": 2.57
+        "riftbound-league-of-legends-trading-card-game-unleashed-blue-sentinel-alternate-art-showcase": 2.61
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-088": {
       "ids": {
@@ -6280,9 +6280,9 @@
     },
     "UNL-089a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-jhin-meticulous-killer-alternate-art-showcase": 1.95
+        "riftbound-league-of-legends-trading-card-game-unleashed-jhin-meticulous-killer-alternate-art-showcase": 1.94
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-090": {
       "ids": {
@@ -6292,177 +6292,177 @@
     },
     "UNL-090a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-leblanc-everywhere-at-once-alternate-art-showcase": 3.44
+        "riftbound-league-of-legends-trading-card-game-unleashed-leblanc-everywhere-at-once-alternate-art-showcase": 3.81
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-091": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-concentrate-common": 0.04
+        "riftbound-league-of-legends-trading-card-game-unleashed-concentrate-common": 0.06
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-092": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-demacian-diplomat-common": 0.04
+        "riftbound-league-of-legends-trading-card-game-unleashed-demacian-diplomat-common": 0.03
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-093": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-dragonsoul-sage-common": 0.06
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-094": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-gemhand-hunter-common": 0.06
+        "riftbound-league-of-legends-trading-card-game-unleashed-gemhand-hunter-common": 0.04
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-095": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-grim-resolve-common": 0.07
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-096": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-hunter-s-machete-common": 0.04
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-097": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-kinkou-initiate-common": 0.13
+        "riftbound-league-of-legends-trading-card-game-unleashed-kinkou-initiate-common": 0.12
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-098": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-targonian-visionary-common": 0.02
+        "riftbound-league-of-legends-trading-card-game-unleashed-targonian-visionary-common": 0.03
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-099": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-towering-combatant-common": 0.08
+        "riftbound-league-of-legends-trading-card-game-unleashed-towering-combatant-common": 0.07
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-100": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-voracious-gromp-common": 0.05
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-101": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-call-to-battle-uncommon": 0.09
+        "riftbound-league-of-legends-trading-card-game-unleashed-call-to-battle-uncommon": 0.08
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-102": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-crowd-favorite-uncommon": 0.07
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-103": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-disposal-order-uncommon": 0.13
+        "riftbound-league-of-legends-trading-card-game-unleashed-disposal-order-uncommon": 0.12
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-104": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-gentle-gemdragon-uncommon": 0.07
+        "riftbound-league-of-legends-trading-card-game-unleashed-gentle-gemdragon-uncommon": 0.08
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-105": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-imposing-challenger-uncommon": 0.08
+        "riftbound-league-of-legends-trading-card-game-unleashed-imposing-challenger-uncommon": 0.06
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-106": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-repulse-uncommon": 0.42
+        "riftbound-league-of-legends-trading-card-game-unleashed-repulse-uncommon": 0.43
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-107": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-stare-down-uncommon": 0.1
+        "riftbound-league-of-legends-trading-card-game-unleashed-stare-down-uncommon": 0.11
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-108": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-wily-newtfish-uncommon": 0.1
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-109": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-blood-rose-rare": 0.13
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-110": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-clash-of-giants-rare": 0.08
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-111": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-determined-sentry-rare": 0.18
+        "riftbound-league-of-legends-trading-card-game-unleashed-determined-sentry-rare": 0.17
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-112": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-irresistible-faefolk-rare": 4.05
+        "riftbound-league-of-legends-trading-card-game-unleashed-irresistible-faefolk-rare": 3.76
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-113": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-master-yi-tempered-rare": 0.1
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-113a": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-master-yi-tempered-alternate-art-showcase": 1.99
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-114": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-nidalee-cat-form-rare": 2.54
+        "riftbound-league-of-legends-trading-card-game-unleashed-nidalee-cat-form-rare": 2.43
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-115": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-nilah-joyful-ascetic-rare": 0.15
+        "riftbound-league-of-legends-trading-card-game-unleashed-nilah-joyful-ascetic-rare": 0.18
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-116": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-poppy-paragon-rare": 0.22
+        "riftbound-league-of-legends-trading-card-game-unleashed-poppy-paragon-rare": 0.23
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-116a": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-poppy-paragon-alternate-art-showcase": 1.55
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-117": {
       "ids": {
@@ -6480,7 +6480,7 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-elder-dragon-alternate-art-showcase": 15.36
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-119": {
       "ids": {
@@ -6490,9 +6490,9 @@
     },
     "UNL-119a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-kha-zix-evolving-hunter-alternate-art-showcase": 1.24
+        "riftbound-league-of-legends-trading-card-game-unleashed-kha-zix-evolving-hunter-alternate-art-showcase": 1.3
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-120": {
       "ids": {
@@ -6504,175 +6504,175 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-rengar-trophy-hunter-alternate-art-showcase": 23.54
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-121": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-bewitching-spirit-common": 0.1
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-122": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-crescent-guardian-common": 0.04
+        "riftbound-league-of-legends-trading-card-game-unleashed-crescent-guardian-common": 0.05
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-123": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-evershade-stalker-common": 0.07
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-124": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-isolate-common": 0.04
+        "riftbound-league-of-legends-trading-card-game-unleashed-isolate-common": 0.05
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-125": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-lunar-boon-common": 0.09
+        "riftbound-league-of-legends-trading-card-game-unleashed-lunar-boon-common": 0.08
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-126": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-megatusk-common": 0.01
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-127": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-mister-root-common": 0.06
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-128": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-star-crossed-common": 0.1
+        "riftbound-league-of-legends-trading-card-game-unleashed-star-crossed-common": 0.08
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-129": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-vicious-snapjaws-common": 0.02
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-130": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-walking-roost-common": 0.04
+        "riftbound-league-of-legends-trading-card-game-unleashed-walking-roost-common": 0.03
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-131": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-abandon-uncommon": 0.25
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-132": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-angler-beast-uncommon": 0.16
+        "riftbound-league-of-legends-trading-card-game-unleashed-angler-beast-uncommon": 0.17
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-133": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-blast-cone-uncommon": 0.05
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-134": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-existential-dread-uncommon": 0.15
+        "riftbound-league-of-legends-trading-card-game-unleashed-existential-dread-uncommon": 0.05
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-135": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-insightful-investigator-uncommon": 0.08
+        "riftbound-league-of-legends-trading-card-game-unleashed-insightful-investigator-uncommon": 0.07
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-136": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-scryer-s-bloom-uncommon": 0.1
+        "riftbound-league-of-legends-trading-card-game-unleashed-scryer-s-bloom-uncommon": 0.08
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-137": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-sinister-poro-uncommon": 0.11
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-138": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-the-list-uncommon": 0.18
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-139": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-bone-skewer-rare": 0.28
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-140": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-conscription-rare": 0.09
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-141": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-evelynn-entrancing-rare": 0.61
+        "riftbound-league-of-legends-trading-card-game-unleashed-evelynn-entrancing-rare": 0.56
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-142": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-heedless-resurrection-rare": 0.3
+        "riftbound-league-of-legends-trading-card-game-unleashed-heedless-resurrection-rare": 0.22
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-143": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-kha-zix-mutating-horror-rare": 0.23
+        "riftbound-league-of-legends-trading-card-game-unleashed-kha-zix-mutating-horror-rare": 0.21
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-143a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-kha-zix-mutating-horror-alternate-art-showcase": 5.03
+        "riftbound-league-of-legends-trading-card-game-unleashed-kha-zix-mutating-horror-alternate-art-showcase": 5.12
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-144": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-maduli-the-gatekeeper-rare": 0.08
+        "riftbound-league-of-legends-trading-card-game-unleashed-maduli-the-gatekeeper-rare": 0.09
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-145": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-pyke-returned-rare": 0.05
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-145a": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-pyke-returned-alternate-art-showcase": 11.03
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-146": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-syndra-transcendent-rare": 0.22
+        "riftbound-league-of-legends-trading-card-game-unleashed-syndra-transcendent-rare": 0.18
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-147": {
       "ids": {
@@ -6682,9 +6682,9 @@
     },
     "UNL-147a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-baron-nashor-alternate-art-showcase": 33.84
+        "riftbound-league-of-legends-trading-card-game-unleashed-baron-nashor-alternate-art-showcase": 36.1
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-148": {
       "ids": {
@@ -6700,9 +6700,9 @@
     },
     "UNL-149a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-diana-no-longer-human-alternate-art-showcase": 2.56
+        "riftbound-league-of-legends-trading-card-game-unleashed-diana-no-longer-human-alternate-art-showcase": 2.59
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-150": {
       "ids": {
@@ -6714,175 +6714,175 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-vex-apathetic-alternate-art-showcase": 15.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-151": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-bandle-soldier-common": 0.04
+        "riftbound-league-of-legends-trading-card-game-unleashed-bandle-soldier-common": 0.03
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-152": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-black-rose-dignitary-common": 0.08
+        "riftbound-league-of-legends-trading-card-game-unleashed-black-rose-dignitary-common": 0.01
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-153": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-carrion-dredger-common": 0.1
+        "riftbound-league-of-legends-trading-card-game-unleashed-carrion-dredger-common": 0.13
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-154": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-crimson-pigeons-common": 0.03
+        "riftbound-league-of-legends-trading-card-game-unleashed-crimson-pigeons-common": 0.04
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-155": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-heroic-charge-common": 0.05
+        "riftbound-league-of-legends-trading-card-game-unleashed-heroic-charge-common": 0.04
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-156": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-loyal-poro-common": 0.06
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-157": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-scrutinizing-sergeant-common": 0.03
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-158": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-shepherd-s-heirloom-common": 0.07
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-159": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-soul-harvest-common": 0.05
+        "riftbound-league-of-legends-trading-card-game-unleashed-soul-harvest-common": 0.06
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-160": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-ultrasoft-poro-common": 0.07
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-161": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-divining-shells-uncommon": 0.07
+        "riftbound-league-of-legends-trading-card-game-unleashed-divining-shells-uncommon": 0.08
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-162": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-enthralling-protector-uncommon": 0.06
+        "riftbound-league-of-legends-trading-card-game-unleashed-enthralling-protector-uncommon": 0.07
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-163": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-mageseeker-investigator-uncommon": 0.08
+        "riftbound-league-of-legends-trading-card-game-unleashed-mageseeker-investigator-uncommon": 0.09
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-164": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-safety-inspector-uncommon": 0.18
+        "riftbound-league-of-legends-trading-card-game-unleashed-safety-inspector-uncommon": 0.16
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-165": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-shadow-s-call-uncommon": 0.34
+        "riftbound-league-of-legends-trading-card-game-unleashed-shadow-s-call-uncommon": 0.32
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-166": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-stalking-wolf-uncommon": 0.04
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-167": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-starhound-uncommon": 0.08
+        "riftbound-league-of-legends-trading-card-game-unleashed-starhound-uncommon": 0.09
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-168": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-undying-loyalty-uncommon": 0.08
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-169": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-ashe-focused-rare": 0.25
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-170": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-atakhan-rare": 0.15
+        "riftbound-league-of-legends-trading-card-game-unleashed-atakhan-rare": 0.16
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-171": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-galio-indefatigable-rare": 0.17
+        "riftbound-league-of-legends-trading-card-game-unleashed-galio-indefatigable-rare": 0.15
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-172": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-leblanc-fragmented-rare": 0.28
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-172a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-leblanc-fragmented-alternate-art-showcase": 2.69
+        "riftbound-league-of-legends-trading-card-game-unleashed-leblanc-fragmented-alternate-art-showcase": 2.68
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-173": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-sacrifice-rare": 1.65
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-174": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-shard-of-undoing-rare": 0.13
+        "riftbound-league-of-legends-trading-card-game-unleashed-shard-of-undoing-rare": 0.12
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-175": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-tactical-retreat-rare": 0.23
+        "riftbound-league-of-legends-trading-card-game-unleashed-tactical-retreat-rare": 0.21
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-176": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-vi-peacekeeper-rare": 1.0
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-176a": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-vi-peacekeeper-alternate-art-showcase": 12.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-177": {
       "ids": {
@@ -6892,9 +6892,9 @@
     },
     "UNL-177a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-ivern-friend-to-all-alternate-art-showcase": 1.19
+        "riftbound-league-of-legends-trading-card-game-unleashed-ivern-friend-to-all-alternate-art-showcase": 1.25
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-178": {
       "ids": {
@@ -6904,9 +6904,9 @@
     },
     "UNL-178a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-poppy-defender-of-the-meek-alternate-art-showcase": 1.5
+        "riftbound-league-of-legends-trading-card-game-unleashed-poppy-defender-of-the-meek-alternate-art-showcase": 1.48
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-179": {
       "ids": {
@@ -6918,7 +6918,7 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-rift-herald-alternate-art-showcase": 9.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-180": {
       "ids": {
@@ -6928,9 +6928,9 @@
     },
     "UNL-181": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-jhin-virtuoso-rare": 0.09
+        "riftbound-league-of-legends-trading-card-game-unleashed-jhin-virtuoso-rare": 0.08
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-182": {
       "ids": {
@@ -6942,7 +6942,7 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-rengar-pridestalker-rare": 0.11
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-184": {
       "ids": {
@@ -6952,9 +6952,9 @@
     },
     "UNL-185": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-pyke-bloodharbor-ripper-rare": 0.08
+        "riftbound-league-of-legends-trading-card-game-unleashed-pyke-bloodharbor-ripper-rare": 0.1
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-186": {
       "ids": {
@@ -6964,9 +6964,9 @@
     },
     "UNL-187": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-vi-piltover-enforcer-rare": 0.15
+        "riftbound-league-of-legends-trading-card-game-unleashed-vi-piltover-enforcer-rare": 0.14
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-188": {
       "ids": {
@@ -6976,9 +6976,9 @@
     },
     "UNL-189": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-lillia-bashful-bloom-rare": 0.12
+        "riftbound-league-of-legends-trading-card-game-unleashed-lillia-bashful-bloom-rare": 0.11
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-190": {
       "ids": {
@@ -6990,7 +6990,7 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-master-yi-wuju-master-rare": 0.08
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-192": {
       "ids": {
@@ -7002,7 +7002,7 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-vex-gloomist-rare": 0.11
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-194": {
       "ids": {
@@ -7014,7 +7014,7 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-ivern-green-father-rare": 0.12
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-196": {
       "ids": {
@@ -7024,9 +7024,9 @@
     },
     "UNL-197": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-diana-scorn-of-the-moon-rare": 0.16
+        "riftbound-league-of-legends-trading-card-game-unleashed-diana-scorn-of-the-moon-rare": 0.17
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-198": {
       "ids": {
@@ -7036,9 +7036,9 @@
     },
     "UNL-199": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-leblanc-deceiver-rare": 0.13
+        "riftbound-league-of-legends-trading-card-game-unleashed-leblanc-deceiver-rare": 0.11
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-200": {
       "ids": {
@@ -7050,7 +7050,7 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-kha-zix-voidreaver-rare": 0.11
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-202": {
       "ids": {
@@ -7062,7 +7062,7 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-poppy-keeper-of-the-hammer-rare": 0.11
       },
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     "UNL-204": {
       "ids": {
@@ -7072,463 +7072,463 @@
     },
     "UNL-205": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-abandoned-hall-uncommon": 0.1
+        "riftbound-league-of-legends-trading-card-game-unleashed-abandoned-hall-uncommon": 0.01
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-206": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-altar-of-blood-uncommon": 0.07
+        "riftbound-league-of-legends-trading-card-game-unleashed-altar-of-blood-uncommon": 0.06
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-207": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-amateur-recital-uncommon": 0.09
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-208": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-black-flame-altar-uncommon": 0.06
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-209": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-dusk-rose-lab-uncommon": 0.1
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-210": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-forbidding-waste-uncommon": 0.14
+        "riftbound-league-of-legends-trading-card-game-unleashed-forbidding-waste-uncommon": 0.11
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-211": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-forgotten-library-uncommon": 0.05
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-212": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-frozen-fortress-uncommon": 0.11
+        "riftbound-league-of-legends-trading-card-game-unleashed-frozen-fortress-uncommon": 0.01
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-213": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-gardens-of-becoming-uncommon": 0.08
+        "riftbound-league-of-legends-trading-card-game-unleashed-gardens-of-becoming-uncommon": 0.07
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-214": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-ripper-s-bay-uncommon": 0.1
+        "riftbound-league-of-legends-trading-card-game-unleashed-ripper-s-bay-uncommon": 0.08
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-215": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-star-spring-uncommon": 0.12
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-216": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-the-academy-uncommon": 0.08
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-217": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-trapping-grounds-uncommon": 0.07
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-218": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-valley-of-idols-uncommon": 0.07
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-219": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-vaults-of-helia-uncommon": 0.08
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-220": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-pouty-poro-overnumbered-showcase": 90.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-221": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-lonely-poro-overnumbered-showcase": 114.99
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-222": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-plundering-poro-overnumbered-showcase": 55.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-223": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-veteran-poro-overnumbered-showcase": 45.66
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-224": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-mystic-poro-overnumbered-showcase": 86.23
+        "riftbound-league-of-legends-trading-card-game-unleashed-mystic-poro-overnumbered-showcase": 85.92
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-225": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-daring-poro-overnumbered-showcase": 80.98
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-226": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-jhin-virtuoso-overnumbered-showcase": 42.18
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-226*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-jhin-virtuoso-signature-showcase": 628.36
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-227": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-rengar-pridestalker-overnumbered-showcase": 62.75
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-227*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-rengar-pridestalker-signature-showcase": 500.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-228": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-pyke-bloodharbor-ripper-overnumbered-showcase": 69.11
+        "riftbound-league-of-legends-trading-card-game-unleashed-pyke-bloodharbor-ripper-overnumbered-showcase": 69.06
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-228*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-pyke-bloodharbor-ripper-signature-showcase": 544.02
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-229": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-vi-piltover-enforcer-overnumbered-showcase": 61.01
+        "riftbound-league-of-legends-trading-card-game-unleashed-vi-piltover-enforcer-overnumbered-showcase": 61.27
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-229*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-vi-piltover-enforcer-signature-showcase": 624.35
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-230": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-lillia-bashful-bloom-overnumbered-showcase": 59.8
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-230*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-lillia-bashful-bloom-signature-showcase": 319.99
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-231": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-master-yi-wuju-master-overnumbered-showcase": 30.7
+        "riftbound-league-of-legends-trading-card-game-unleashed-master-yi-wuju-master-overnumbered-showcase": 31.8
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-231*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-master-yi-wuju-master-signature-showcase": 324.99
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-232": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-vex-gloomist-overnumbered-showcase": 108.45
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-232*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-vex-gloomist-signature-showcase": 500.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-233": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-ivern-green-father-overnumbered-showcase": 48.85
+        "riftbound-league-of-legends-trading-card-game-unleashed-ivern-green-father-overnumbered-showcase": 48.93
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-233*": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-ivern-green-father-signature-showcase": 352.68
+        "riftbound-league-of-legends-trading-card-game-unleashed-ivern-green-father-signature-showcase": 331.6
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-234": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-diana-scorn-of-the-moon-overnumbered-showcase": 100.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-234*": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-diana-scorn-of-the-moon-signature-showcase": 1548.55
+        "riftbound-league-of-legends-trading-card-game-unleashed-diana-scorn-of-the-moon-signature-showcase": 1575.58
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-235": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-leblanc-deceiver-overnumbered-showcase": 114.95
+        "riftbound-league-of-legends-trading-card-game-unleashed-leblanc-deceiver-overnumbered-showcase": 109.98
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-235*": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-leblanc-deceiver-signature-showcase": 985.25
+        "riftbound-league-of-legends-trading-card-game-unleashed-leblanc-deceiver-signature-showcase": 961.23
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-236": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-kha-zix-voidreaver-overnumbered-showcase": 26.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-236*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-kha-zix-voidreaver-signature-showcase": 275.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-237": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-poppy-keeper-of-the-hammer-overnumbered-showcase": 20.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-237*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-poppy-keeper-of-the-hammer-signature-showcase": 308.66
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-238": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-baron-nashor-ultimate-showcase": 1533.33
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-R01": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-fury-rune-common": 0.06
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-R01a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-fury-rune-r01a-showcase": 3.25
+        "riftbound-league-of-legends-trading-card-game-unleashed-fury-rune-r01a-showcase": 3.1
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-R01b": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-fury-rune-r01b-promo": 3.99
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-R01c": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-fury-rune-r01c-promo": 14.05
+        "riftbound-league-of-legends-trading-card-game-unleashed-fury-rune-r01c-promo": 4.13
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-R02": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-calm-rune-common": 0.12
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-R02a": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-calm-rune-r02a-showcase": 6.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-R02b": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-calm-rune-r02b-promo": 7.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-R02c": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-calm-rune-r02c-promo": 16.32
+        "riftbound-league-of-legends-trading-card-game-unleashed-calm-rune-r02c-promo": 5.92
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-R03": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-mind-rune-common": 0.11
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-R03a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-mind-rune-r03a-showcase": 3.64
+        "riftbound-league-of-legends-trading-card-game-unleashed-mind-rune-r03a-showcase": 3.41
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-R03b": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-mind-rune-r03b-promo": 4.75
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-R03c": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-mind-rune-r03c-promo": 15.32
+        "riftbound-league-of-legends-trading-card-game-unleashed-mind-rune-r03c-promo": 6.45
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-R04": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-body-rune-common": 0.09
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-R04a": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-body-rune-r04a-showcase": 3.8
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-R04b": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-body-rune-r04b-promo": 3.82
+        "riftbound-league-of-legends-trading-card-game-unleashed-body-rune-r04b-promo": 3.83
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-R04c": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-body-rune-r04c-promo": 18.07
+        "riftbound-league-of-legends-trading-card-game-unleashed-body-rune-r04c-promo": 6.45
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-R05": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-chaos-rune-common": 0.09
+        "riftbound-league-of-legends-trading-card-game-unleashed-chaos-rune-common": 0.1
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-R05a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-chaos-rune-r05a-showcase": 8.15
+        "riftbound-league-of-legends-trading-card-game-unleashed-chaos-rune-r05a-showcase": 8.53
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-R05b": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-chaos-rune-r05b-promo": 6.99
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-R05c": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-chaos-rune-r05c-promo": 13.65
+        "riftbound-league-of-legends-trading-card-game-unleashed-chaos-rune-r05c-promo": 6.52
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-R06": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-order-rune-common": 0.09
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-R06a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-order-rune-r06a-showcase": 2.96
+        "riftbound-league-of-legends-trading-card-game-unleashed-order-rune-r06a-showcase": 3.07
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-R06b": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-order-rune-r06b-promo": 3.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "UNL-R06c": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-order-rune-r06c-promo": 17.76
+        "riftbound-league-of-legends-trading-card-game-unleashed-order-rune-r06c-promo": 7.59
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-T01": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-baron-pit-gold": 0.01
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-T02": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-bird-buff": 0.05,
+        "riftbound-league-of-legends-trading-card-game-unleashed-bird-buff": 0.06,
         "riftbound-league-of-legends-trading-card-game-unleashed-bird-gold": 0.1
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-T03": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-unleashed-brush-buff": 0.08
+        "riftbound-league-of-legends-trading-card-game-unleashed-brush-buff": 0.07
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-T06": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-reflection-buff": 0.07,
-        "riftbound-league-of-legends-trading-card-game-unleashed-reflection-gold": 0.11
+        "riftbound-league-of-legends-trading-card-game-unleashed-reflection-gold": 0.1
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-T07": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-sprite-buff": 0.06,
-        "riftbound-league-of-legends-trading-card-game-unleashed-sprite-gold": 0.11
+        "riftbound-league-of-legends-trading-card-game-unleashed-sprite-gold": 0.1
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "UNL-T08": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-unleashed-xp-tracker-buff": 0.05,
-        "riftbound-league-of-legends-trading-card-game-unleashed-xp-tracker-gold": 0.07
+        "riftbound-league-of-legends-trading-card-game-unleashed-xp-tracker-gold": 0.06
       },
-      "updated": "2026-12-08"
+      "updated": "2026-12-22"
     },
     "VEN-001": {
       "ids": {
@@ -7646,9 +7646,9 @@
     },
     "VEN-019a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-renekton-rage-fueled-alternate-art-rare": 0.81
+        "riftbound-league-of-legends-trading-card-game-vendetta-renekton-rage-fueled-alternate-art-rare": 0.79
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-020": {
       "ids": {
@@ -7664,9 +7664,9 @@
     },
     "VEN-021a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-akali-deadly-weapon-alternate-art-showcase": 6.28
+        "riftbound-league-of-legends-trading-card-game-vendetta-akali-deadly-weapon-alternate-art-showcase": 6.43
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-022": {
       "ids": {
@@ -7682,9 +7682,9 @@
     },
     "VEN-023a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-zed-from-the-shadows-alternate-art-showcase": 1.25
+        "riftbound-league-of-legends-trading-card-game-vendetta-zed-from-the-shadows-alternate-art-showcase": 1.24
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-024": {
       "ids": {
@@ -7778,9 +7778,9 @@
     },
     "VEN-038a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-akali-silent-alternate-art-showcase": 5.23
+        "riftbound-league-of-legends-trading-card-game-vendetta-akali-silent-alternate-art-showcase": 5.37
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-039": {
       "ids": {
@@ -7808,9 +7808,9 @@
     },
     "VEN-042a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-shen-scourge-of-shadows-alternate-art-showcase": 0.46
+        "riftbound-league-of-legends-trading-card-game-vendetta-shen-scourge-of-shadows-alternate-art-showcase": 0.48
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-043": {
       "ids": {
@@ -7820,9 +7820,9 @@
     },
     "VEN-044": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-astral-heron-epic": 28.26
+        "riftbound-league-of-legends-trading-card-game-vendetta-astral-heron-epic": 28.18
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-045": {
       "ids": {
@@ -7838,9 +7838,9 @@
     },
     "VEN-046a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-nasus-ascended-alternate-art-showcase": 1.36
+        "riftbound-league-of-legends-trading-card-game-vendetta-nasus-ascended-alternate-art-showcase": 1.34
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-047": {
       "ids": {
@@ -7946,9 +7946,9 @@
     },
     "VEN-063a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-nasus-guardian-of-knowledge-alternate-art-showcase": 0.66
+        "riftbound-league-of-legends-trading-card-game-vendetta-nasus-guardian-of-knowledge-alternate-art-showcase": 0.62
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-064": {
       "ids": {
@@ -7984,7 +7984,7 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-vendetta-jayce-brilliant-inventor-alternate-art-epic": 0.49
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-069": {
       "ids": {
@@ -7994,15 +7994,15 @@
     },
     "VEN-069a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-mel-newly-awakened-alternate-art-showcase": 1.37
+        "riftbound-league-of-legends-trading-card-game-vendetta-mel-newly-awakened-alternate-art-showcase": 1.35
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-069b": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-mel-newly-awakened-epic": 63.8
+        "riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-mel-newly-awakened-epic": 61.36
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-070": {
       "ids": {
@@ -8096,9 +8096,9 @@
     },
     "VEN-084a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-ambessa-the-wolf-alternate-art-showcase": 1.12
+        "riftbound-league-of-legends-trading-card-game-vendetta-ambessa-the-wolf-alternate-art-showcase": 1.13
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-085": {
       "ids": {
@@ -8128,7 +8128,7 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-vendetta-jayce-hammer-in-hand-alternate-art-showcase": 0.52
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-089": {
       "ids": {
@@ -8156,9 +8156,9 @@
     },
     "VEN-092a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-renekton-brute-alternate-art-showcase": 0.71
+        "riftbound-league-of-legends-trading-card-game-vendetta-renekton-brute-alternate-art-showcase": 0.66
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-093": {
       "ids": {
@@ -8270,9 +8270,9 @@
     },
     "VEN-110a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-mel-defiant-soul-alternate-art-showcase": 0.88
+        "riftbound-league-of-legends-trading-card-game-vendetta-mel-defiant-soul-alternate-art-showcase": 0.86
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-111": {
       "ids": {
@@ -8288,9 +8288,9 @@
     },
     "VEN-112a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-zed-without-a-sound-alternate-art-showcase": 1.97
+        "riftbound-league-of-legends-trading-card-game-vendetta-zed-without-a-sound-alternate-art-showcase": 1.91
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-113": {
       "ids": {
@@ -8300,9 +8300,9 @@
     },
     "VEN-113a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-kennen-storm-of-shuriken-alternate-art-showcase": 2.0
+        "riftbound-league-of-legends-trading-card-game-vendetta-kennen-storm-of-shuriken-alternate-art-showcase": 2.02
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-114": {
       "ids": {
@@ -8438,9 +8438,9 @@
     },
     "VEN-135a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-kennen-keeper-of-balance-alternate-art-showcase": 2.48
+        "riftbound-league-of-legends-trading-card-game-vendetta-kennen-keeper-of-balance-alternate-art-showcase": 2.62
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-136": {
       "ids": {
@@ -8450,9 +8450,9 @@
     },
     "VEN-136a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-ambessa-respected-and-feared-alternate-art-showcase": 0.94
+        "riftbound-league-of-legends-trading-card-game-vendetta-ambessa-respected-and-feared-alternate-art-showcase": 0.93
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-137": {
       "ids": {
@@ -8468,9 +8468,9 @@
     },
     "VEN-138a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-shen-leader-of-the-kinkou-order-alternate-art-showcase": 1.08
+        "riftbound-league-of-legends-trading-card-game-vendetta-shen-leader-of-the-kinkou-order-alternate-art-showcase": 0.95
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-139": {
       "ids": {
@@ -8642,243 +8642,243 @@
     },
     "VEN-167": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-vi-destructive-overnumbered-showcase": 43.05
+        "riftbound-league-of-legends-trading-card-game-vendetta-vi-destructive-overnumbered-showcase": 43.06
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-168": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-jinx-demolitionist-overnumbered-showcase": 59.46
+        "riftbound-league-of-legends-trading-card-game-vendetta-jinx-demolitionist-overnumbered-showcase": 59.51
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-169": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-zed-from-the-shadows-overnumbered-showcase": 36.07
+        "riftbound-league-of-legends-trading-card-game-vendetta-zed-from-the-shadows-overnumbered-showcase": 34.73
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-170": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-vendetta-shen-scourge-of-shadows-overnumbered-showcase": 27.29
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-171": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-riven-shattered-overnumbered-showcase": 51.23
+        "riftbound-league-of-legends-trading-card-game-vendetta-riven-shattered-overnumbered-showcase": 49.21
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-172": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-draven-showboat-overnumbered-showcase": 39.64
+        "riftbound-league-of-legends-trading-card-game-vendetta-draven-showboat-overnumbered-showcase": 38.19
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-173": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-vendetta-swain-visionary-overnumbered-showcase": 22.8
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-174": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-vendetta-irelia-fervent-overnumbered-showcase": 70.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-175": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-jayce-man-of-progress-overnumbered-showcase": 59.73
+        "riftbound-league-of-legends-trading-card-game-vendetta-jayce-man-of-progress-overnumbered-showcase": 59.64
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-176": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-viktor-innovator-overnumbered-showcase": 51.0
+        "riftbound-league-of-legends-trading-card-game-vendetta-viktor-innovator-overnumbered-showcase": 50.74
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-177": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-renekton-brute-overnumbered-showcase": 35.36
+        "riftbound-league-of-legends-trading-card-game-vendetta-renekton-brute-overnumbered-showcase": 34.64
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-178": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-nasus-guardian-of-knowledge-overnumbered-showcase": 34.81
+        "riftbound-league-of-legends-trading-card-game-vendetta-nasus-guardian-of-knowledge-overnumbered-showcase": 33.75
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-179": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-rengar-trophy-hunter-overnumbered-showcase": 138.12
+        "riftbound-league-of-legends-trading-card-game-vendetta-rengar-trophy-hunter-overnumbered-showcase": 138.11
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-180": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-kha-zix-evolving-hunter-overnumbered-showcase": 26.53
+        "riftbound-league-of-legends-trading-card-game-vendetta-kha-zix-evolving-hunter-overnumbered-showcase": 25.03
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-181": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-gangplank-naval-overnumbered-showcase": 49.16
+        "riftbound-league-of-legends-trading-card-game-vendetta-gangplank-naval-overnumbered-showcase": 46.96
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-182": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-illaoi-prophet-of-the-great-kraken-overnumbered-showcase": 82.21
+        "riftbound-league-of-legends-trading-card-game-vendetta-illaoi-prophet-of-the-great-kraken-overnumbered-showcase": 81.7
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-183": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-diana-no-longer-human-overnumbered-showcase": 40.04
+        "riftbound-league-of-legends-trading-card-game-vendetta-diana-no-longer-human-overnumbered-showcase": 40.05
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-184": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-leona-determined-overnumbered-showcase": 57.16
+        "riftbound-league-of-legends-trading-card-game-vendetta-leona-determined-overnumbered-showcase": 58.49
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-185": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-kayle-justified-overnumbered-showcase": 138.54
+        "riftbound-league-of-legends-trading-card-game-vendetta-kayle-justified-overnumbered-showcase": 142.08
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-186": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-morgana-vindictive-overnumbered-showcase": 73.19
+        "riftbound-league-of-legends-trading-card-game-vendetta-morgana-vindictive-overnumbered-showcase": 72.58
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-187": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-ambessa-respected-and-feared-overnumbered-showcase": 26.98
+        "riftbound-league-of-legends-trading-card-game-vendetta-ambessa-respected-and-feared-overnumbered-showcase": 26.88
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-188": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-mel-defiant-soul-overnumbered-showcase": 32.48
+        "riftbound-league-of-legends-trading-card-game-vendetta-mel-defiant-soul-overnumbered-showcase": 30.95
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-189": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-vendetta-akali-rogue-assassin-overnumbered-showcase": 307.44
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-189*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-vendetta-akali-rogue-assassin-signature-showcase": 3017.71
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-190": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-vendetta-renekton-butcher-of-the-sands-overnumbered-showcase": 25.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-190*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-vendetta-renekton-butcher-of-the-sands-signature-showcase": 263.34
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-191": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-zed-master-of-shadows-overnumbered-showcase": 121.1
+        "riftbound-league-of-legends-trading-card-game-vendetta-zed-master-of-shadows-overnumbered-showcase": 120.8
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-191*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-vendetta-zed-master-of-shadows-signature-showcase": 954.72
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-192": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-nasus-curator-of-the-sands-overnumbered-showcase": 96.42
+        "riftbound-league-of-legends-trading-card-game-vendetta-nasus-curator-of-the-sands-overnumbered-showcase": 97.25
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-192*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-vendetta-nasus-curator-of-the-sands-signature-showcase": 349.49
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-193": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-vendetta-shen-eye-of-twilight-overnumbered-showcase": 58.6
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-193*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-vendetta-shen-eye-of-twilight-signature-showcase": 150.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-194": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-jayce-defender-of-tomorrow-overnumbered-showcase": 146.49
+        "riftbound-league-of-legends-trading-card-game-vendetta-jayce-defender-of-tomorrow-overnumbered-showcase": 144.6
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-194*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-vendetta-jayce-defender-of-tomorrow-signature-showcase": 1102.53
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-195": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-mel-soul-s-reflection-overnumbered-showcase": 70.55
+        "riftbound-league-of-legends-trading-card-game-vendetta-mel-soul-s-reflection-overnumbered-showcase": 69.5
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-195*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-vendetta-mel-soul-s-reflection-signature-showcase": 57.79
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-196": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-ambessa-matriarch-of-war-overnumbered-showcase": 44.06
+        "riftbound-league-of-legends-trading-card-game-vendetta-ambessa-matriarch-of-war-overnumbered-showcase": 43.88
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-196*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-vendetta-ambessa-matriarch-of-war-signature-showcase": 159.99
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-197": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-kennen-heart-of-the-tempest-overnumbered-showcase": 116.85
+        "riftbound-league-of-legends-trading-card-game-vendetta-kennen-heart-of-the-tempest-overnumbered-showcase": 117.12
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-197*": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-vendetta-kennen-heart-of-the-tempest-signature-showcase": 250.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-R01": {
       "ids": {
@@ -8890,13 +8890,13 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-vendetta-fury-rune-r01a-showcase": 5.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-R01b": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-fury-rune-r01b-common": 6.92
+        "riftbound-league-of-legends-trading-card-game-vendetta-fury-rune-r01b-common": 6.64
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-R02": {
       "ids": {
@@ -8908,13 +8908,13 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-vendetta-calm-rune-r02a-showcase": 3.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-R02b": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-vendetta-calm-rune-r02b-promo": 6.0
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-R03": {
       "ids": {
@@ -8924,15 +8924,15 @@
     },
     "VEN-R03a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-mind-rune-r03a-showcase": 3.89
+        "riftbound-league-of-legends-trading-card-game-vendetta-mind-rune-r03a-showcase": 3.92
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-R03b": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-mind-rune-r03b-common": 8.5
+        "riftbound-league-of-legends-trading-card-game-vendetta-mind-rune-r03b-common": 8.54
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-R04": {
       "ids": {
@@ -8942,15 +8942,15 @@
     },
     "VEN-R04a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-body-rune-r04a-showcase": 4.37
+        "riftbound-league-of-legends-trading-card-game-vendetta-body-rune-r04a-showcase": 4.42
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-R04b": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-body-rune-r04b-common": 1.48
+        "riftbound-league-of-legends-trading-card-game-vendetta-body-rune-r04b-common": 1.43
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-R05": {
       "ids": {
@@ -8962,13 +8962,13 @@
       "ids": {
         "riftbound-league-of-legends-trading-card-game-vendetta-chaos-rune-r05a-showcase": 7.25
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-R05b": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-chaos-rune-r05b-common": 15.38
+        "riftbound-league-of-legends-trading-card-game-vendetta-chaos-rune-r05b-common": 15.29
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-R06": {
       "ids": {
@@ -8978,51 +8978,51 @@
     },
     "VEN-R06a": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-order-rune-r06a-showcase": 5.27
+        "riftbound-league-of-legends-trading-card-game-vendetta-order-rune-r06a-showcase": 5.17
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-R06b": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-order-rune-r06b-common": 4.97
+        "riftbound-league-of-legends-trading-card-game-vendetta-order-rune-r06b-common": 4.68
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-SP1": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-vendetta-kai-sa-survivor-showcase": 49.99
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-SP2": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-sona-harmonious-showcase": 14.63
+        "riftbound-league-of-legends-trading-card-game-vendetta-sona-harmonious-showcase": 14.39
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-SP3": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-ahri-inquisitive-showcase": 22.98
+        "riftbound-league-of-legends-trading-card-game-vendetta-ahri-inquisitive-showcase": 23.3
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-SP4": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-sett-brawler-showcase": 6.42
+        "riftbound-league-of-legends-trading-card-game-vendetta-sett-brawler-showcase": 6.45
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-SP5": {
       "ids": {
         "riftbound-league-of-legends-trading-card-game-vendetta-ezreal-prodigy-showcase": 9.99
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-SP6": {
       "ids": {
-        "riftbound-league-of-legends-trading-card-game-vendetta-lux-crownguard-showcase": 11.49
+        "riftbound-league-of-legends-trading-card-game-vendetta-lux-crownguard-showcase": 11.87
       },
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     "VEN-T01": {
       "ids": {
